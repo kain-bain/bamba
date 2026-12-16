@@ -1,0 +1,211 @@
+<!DOCTYPE html>
+<html> 
+    <head>
+
+        <title>Bamba Realtors | Modern Real Estate in Kenya</title>
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <meta http-equiv="Content-Type" content="text/html;charset=UTF-8">
+        <link rel="preconnect" href="https://fonts.googleapis.com">
+        <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+        <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:ital,wght@0,200..800;1,200..800&display=swap" rel="stylesheet">
+        <link rel="stylesheet" href="styles.css">
+        
+    </head>
+
+    <body>
+        <header>
+            <div class="nav-container">
+                <a href="#" class="logo">BAMBA<span>REALTORS</span></a>
+                <ul class="nav-links">
+                    <li><a href="#listings">Properties</a></li>
+                    <li><a href="#why-us">Why Bamba</a></li>
+                    <li><a href="#land">Land & Plots</a></li>
+                    <li><a href="#contact">Contact</a></li>
+                </ul>
+                <a href="#contact" class="btn-primary">Book Viewing</a>
+            </div>
+        </header>
+
+        <div class="hero">
+            <div class="hero-tag"> TRUSTED REAL ESATE IN KENYA </div>
+            <h1> Find a Space That Moves You Forward</h1>
+            <p> Verified title deeds, prime residential apartments and high-growth investmets across Nairobi, Kiambu & Coast</p>
+
+            <!-- Search Widget-->
+             <form class="search-bar" onsubmit="event.preventDefault(); document.getElemntById('listings').scrollINtoView();">
+                <div class="search-field">
+                    <label>Location </label>
+                    <input type="text" placeholder="e.g. Kilimani, Diani, Kileleshwa, Kiambu...">
+                </div>
+                <div class="seacrh-field">
+                    <label> Property Type </label>
+                    <select>
+                       <option> All Properties </option>
+                       <option> Apartments </option>
+                       <option> Townhouses/Villas </option>
+                       <option> Prime Land/Plots </option>
+                    </select>
+                </div>
+                <button type="submit" class="btn-search">Search </button>
+               </form>
+        </div>
+        </div>
+
+        <section id="listings"> 
+            <div class="section-header">
+                <div>
+                    <h2>Featured Properties </h2>
+                    <p>Handpicked homes and verified investment opportunities. </p>
+                </div>
+                <a href="#contact" class="btn-primary"> View All Listings </a>
+            </div>
+            
+            <div class="properties-grid">
+                <!--Card 1 -->
+                <div class="property-card">
+                    <div class="card-img-wrapper">
+                        <span class="badge sale"> FOR SALE</span>
+                        <img src="" alt="Modern Villa">
+                    </div>
+                    <div class="card-body">
+                        <div class="price">KES 140,000<span>/ month</span></div>
+                        <h3 class="card-title">Skyline 2-Bedroom Duplex Apartment</h3>
+                        <p class="location">Kilimani, Nairobi</p>
+                        <div class="specs">
+                            <span> 2 Beds </span>
+                            <span> 3 Baths </span>
+                            <span> Heated Pool </span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!--Card 2-->
+                <div class="property-card">
+                    <div class="card-img-wrapper">
+                        <span class="badge sale"> FOR SALE</span>
+                        <img src="" alt="Modern Villa">
+                    </div>
+                    <div class="card-body">
+                        <div class="price">KES 140,000<span>/ month</span></div>
+                        <h3 class="card-title">Skyline 2-Bedroom Duplex Apartment</h3>
+                        <p class="location">Kilimani, Nairobi</p>
+                        <div class="specs">
+                            <span> 2 Beds </span>
+                            <span> 3 Baths </span>
+                            <span> Infinity Heated Pool </span>
+                        </div>
+                    </div>
+                </div>
+
+
+                <!--Card 3-->
+                <div class="property-card">
+                    <div class="card-img-wrapper">
+                        <span class="badge sale"> FOR SALE</span>
+                        <img src="" alt="Modern Villa">
+                    </div>
+                    <div class="card-body">
+                        <div class="price">KES 140,000<span>/ month</span></div>
+                        <h3 class="card-title">Skyline 2-Bedroom Duplex Apartment</h3>
+                        <p class="location">Kilimani, Nairobi</p>
+                        <div class="specs">
+                            <span> 2 Beds </span>
+                            <span> 3 Baths </span>
+                            <span> Heated Pool </span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </section>
+        
+        <!-- Why Bamba -->
+         <div class="features-wrapper" id="why-us">
+            <div class="features-container">
+                <h2 style="font-size: 1.2rem;"> Why Buyor Invest With Bamba Realtors?</h2>
+                <p style="color: #CBD5E1; margin-top: 0.5re;"> We take the guesswork and risk out of property transactions.</p>
+                
+                <div class="features-grid">
+                    <div class="feature-box">
+                        <span class="feature-icon"></span>
+                        <h3>100% Verified Titles </h3>
+                        <p>Every property undergoes strick legal due diligence and ArdhiSasa search verification before listing.</p>
+                    </div>
+                    <div class="feature-box">
+                        <span class="feature-icon"></span>
+                        <h3>Flexible Payment Plans </h3>
+                        <p>Pay cash with discounts, opt for zero-interest developer installments, or get connected to parter banks.</p>
+                    </div>
+                    <div class="feature-box">
+                        <span class="feature-icon"></span>
+                        <h3>High-ROI Locations </h3>
+                        <p>We target high-growth corridors with proven rental yields and rapid capital appreciation.</p>
+                    </div>
+                    <div class="feature-box">
+                        <span class="feature-icon"></span>
+                        <h3>Schedule A Site Visit</h3>
+                        <p>Book a guided aite tour any day of the week-including Saturdays-with zero obligation.</p>
+                    </div>
+                </div>
+            </div>
+         </div>
+
+    <!-- Lead Capture -->
+     <section id="contact">
+        <div class="cta-box">
+            <div class="cta-text">
+                <h2>Ready to schedule a site visit?</h2>
+                <p>Leave your details and a Bamba Realtors advisor will reach out within 30 minutes via call or WhatApp.</p>
+                <p><strong> Call / WhatsApp:</strong>+254700 254 254 <br>
+                    <strong> Office:</strong> Westlands Commercial Centre, Nairobi</p>
+            </div>
+            <form class="contact-form" onsubmit="event.preventDefault();alert('asante! A Bamba Realtors advisor will contact you shortly.');" >
+                <input type="text" placeholder="Your Full Name" required>
+                <input type="tel" placeholder="Phone / WhatsApp Number (e.g. 0712...)" required>
+                <select>
+                    <option> I am lookig to Buy a Home </option>
+                    <option> I am looking to Rent </option>
+                    <option>I want to List my Property </option>
+                </select>
+                <button type="submit" class="btn-primary" style="padding: 1rem; font-size: 1rem;"> Request Callback</button>
+            </form>
+        </div>
+     </section>
+    
+    <!-- Footer-->
+     <footer>
+        <div class="footer-grid">
+            <div class="footer-brand">
+                <h3> BAMBA <span> REALTORS </span></h3>
+                <p>Your trusted partner in residential homes, commercial spaces and verified land investments across Kenya.</p>
+            </div>
+            <div class="footer-col">
+                <h4>Quick Links </h4>
+                <ul>
+                    <li><a href="#">Kilimani & Kileleshwa</a></li>
+                    <li><a href="#">Runda & Kiambu Road </a></li>
+                    <li><a href="#">Ruiru & Kiambu Road </a></li>
+                    <li><a href="#">Diani & Mombasa</a></li>
+                </ul>
+            </div>
+            <div class="footer-col">
+                <h4>Legal</h4>
+                <ul>
+                    <li><a href="#">EARB Registered</a></li>
+                    <li><a href="#">Privacy Policy</a></li>
+                    <li><a href="#">Terms of Service</a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 Bamba Realtors Ltd. All rights reserved.
+        </div>
+     </footer>
+     <a href="https://wa.me/254794575057?text=Hello%20Bamba%20Realtors,%20I%20would%20like%20to%20inquire%20about%20a%20property." class="whatsapp-float" target="_blank" rel="noopener">
+        Chat on WhatsApp
+     </a>
+
+    </body>
+
+
+</html>
