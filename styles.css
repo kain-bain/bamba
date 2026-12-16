@@ -73,30 +73,60 @@ header {
 .nav-links a:hover { color: var(--accent); }
 
 .hero {
-    background: linear-gradient(rgba(15, 41, 34, 0.7), rgba(15, 41, 34, 0.7)),
+    background: linear-gradient(rgba(15, 41, 34, 0.8), rgba(15, 41, 34, 0.8)),
                 url('https://images.unsplash.com/photo-1600596542815-ffad4c1539a9?auto=format&fit=crop&w=1600&q=80') center/cover no-repeat;
-    min-height: 50vh;
+    min-height: 65vh;
+    position: relative;
     display: flex;
     justify-content: center;
     text-align: center;
     align-items: center;
     color: var(--white);
-    padding: 1.5rem;
+    padding: 2rem 1rem;
 }
 
-.hero h1 { font-size: 2.2rem; font-weight: 700; line-height: 1.2; margin-bottom: 1rem; }
-.hero p { font-size: 1rem; color: #e2e8f0; margin-bottom: 1.5rem; max-width: 100%; margin-left: auto; margin-right: auto; }
+.hero::before {
+    content: '';
+    position: absolute;
+    inset: 0;
+    background: linear-gradient(135deg, rgba(255,255,255,0.03) 0%, transparent 50%, rgba(255,255,255,0.03) 100%);
+    pointer-events: none;
+}
+
+.hero h1 {
+    font-size: 3rem;
+    font-weight: 800;
+    line-height: 1.1;
+    margin-bottom: 1.5rem;
+    letter-spacing: -0.02em;
+}
+
+.hero p {
+    font-size: 1.2rem;
+    color: #e2e8f0;
+    max-width: 700px;
+    margin: 0 auto 2rem;
+    font-weight: 400;
+}
+
 .hero-tag {
     display: inline-block;
-    background: rgba(217, 119, 6, 0.2);
-    border: 1px solid var(--accent);
-    color: var(--accent);
-    padding: 0.3rem 0.8rem;
-    border-radius: 25px;
-    font-size: 0.75rem;
-    font-weight: 600;
-    letter-spacing: 0.3rem;
-    margin-bottom: 1rem;
+    background: var(--accent);
+    color: var(--white);
+    padding: 0.6rem 1.5rem;
+    border-radius: var(--radius);
+    font-size: 0.85rem;
+    font-weight: 700;
+    letter-spacing: 0.15rem;
+    text-transform: uppercase;
+    margin-bottom: 2rem;
+    box-shadow: 0 5px 15px rgba(217, 119, 6, 0.4);
+    animation: pulse 2s ease infinite;
+}
+
+@keyframes pulse {
+    0%, 100% { box-shadow: 0 5px 15px rgba(217, 119, 6, 0.4); }
+    50% { box-shadow: 0 5px 25px rgba(217, 119, 6, 0.6); }
 }
 
 .search-bar {
